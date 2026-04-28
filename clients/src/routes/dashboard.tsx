@@ -35,7 +35,7 @@ function Dashboard() {
         <div className="absolute right-0 top-1/2 h-[400px] w-[400px] rounded-full bg-secondary/10 blur-3xl" />
       </div>
 
-      <NavBar />
+      <NavBar sticky={false} />
 
       <main className="mx-auto max-w-7xl px-6 pt-4">
         {/* Header row */}

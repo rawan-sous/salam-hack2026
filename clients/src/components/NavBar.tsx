@@ -2,20 +2,25 @@ import { motion } from "framer-motion";
 import { Link, useLocation } from "@tanstack/react-router";
 import { Sparkles } from "lucide-react";
 
-export function NavBar() {
+type NavBarProps = {
+  sticky?: boolean;
+};
+
+export function NavBar({ sticky = true }: NavBarProps) {
   const { pathname } = useLocation();
   const links = [
     { to: "/", label: "Home" },
     { to: "/dashboard", label: "Dashboard" },
   ] as const;
 
+  const headerClassName = `${sticky ? "sticky top-0 z-50 " : ""}w-full`;
+
   return (
-    // style for navbar 
     <motion.header
       initial={{ y: -20, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.5 }}
-      className="sticky top-0 z-50 w-full"
+      className={headerClassName}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         <Link to="/" className="group flex items-center gap-2">
