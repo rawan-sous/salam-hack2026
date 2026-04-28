@@ -33,7 +33,9 @@ export function AutoCancelCard({ user }: { user: DemoUser }) {
           </div>
           <div>
             <h3 className="font-semibold">Auto-Cancel</h3>
-            <p className="text-xs text-muted-foreground">Cancel subscriptions inactive for 30 days</p>
+            <p className="text-xs text-muted-foreground">
+              Cancel subscriptions inactive for 30 days
+            </p>
           </div>
         </div>
 
@@ -44,9 +46,11 @@ export function AutoCancelCard({ user }: { user: DemoUser }) {
         >
           {/* //style for  circle button */}
           <motion.span
-            animate={{ x: enabled ? 22 : 2 }}
+            animate={{
+              left: enabled ? "calc(100% - 22px)" : "2px",
+            }}
             transition={{ type: "spring", stiffness: 500, damping: 30 }}
-            className="absolute top-1  h-5 w-5 rounded-full bg-foreground shadow-card"
+            className="absolute top-1 h-5 w-5 rounded-full bg-foreground shadow-card"
           />
         </button>
       </div>
@@ -105,7 +109,8 @@ export function AutoCancelCard({ user }: { user: DemoUser }) {
           >
             <CheckCircle2 className="h-4 w-4" />
             <span>
-              {cancelled.length} subscription{cancelled.length > 1 ? "s" : ""} cancelled — saved this month!
+              {cancelled.length} subscription{cancelled.length > 1 ? "s" : ""} cancelled — saved
+              this month!
             </span>
           </motion.div>
         )}
