@@ -2,6 +2,10 @@
 
 MoneyMind AI is a smart financial dashboard that helps users analyze their subscription behavior, detect wasted spending, and receive AI-powered recommendations to improve their financial decisions.
 
+https://docs.google.com/presentation/d/1FD-5WDyiTLxjFbm8iLL67PmSFvnsgIcKIFP9gW_x00k/edit?usp=sharing 
+
+<img width="1897" height="763" alt="image" src="https://github.com/user-attachments/assets/6cd18ae2-ca23-47bd-a0ab-6c5706103b62" />
+
 ---
 
 ## 🚀 Features
