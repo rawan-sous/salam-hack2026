@@ -8,6 +8,10 @@ https://docs.google.com/presentation/d/1FD-5WDyiTLxjFbm8iLL67PmSFvnsgIcKIFP9gW_x
 
 ---
 
+<img width="1077" height="598" alt="image" src="https://github.com/user-attachments/assets/7a301ec7-05a6-4222-9f6b-2964c8a2bdec" />
+
+---
+
 ## 🚀 Features
 
 ### 📊 Dashboard Overview
@@ -75,6 +79,8 @@ https://docs.google.com/presentation/d/1FD-5WDyiTLxjFbm8iLL67PmSFvnsgIcKIFP9gW_x
 
 ---
 
+
+
 ## ⚙️ Installation & Setup
 
 1️⃣ Clone the repository
@@ -104,3 +110,8 @@ Create a .env file inside the server/ folder:
 GROQ_API_KEY=your_api_key_here
 SUPABASE_URL=your_supabase_url
 SUPABASE_KEY=your_supabase_key
+
+
+
+
+
